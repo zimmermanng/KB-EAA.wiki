@@ -1,4 +1,4 @@
-# Willkommen zum Github-Repository des KB-EAA
+# Willkommen zum Github-Wiki des KB-EAA
 
 Hier finden Sie Informationen zum Knowledge Badge EAA, das vom [DACH-Verband](https://iaap-dach.org) herausgegeben wird.
 
