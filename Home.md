@@ -11,3 +11,7 @@ Hier finden Sie Informationen zum Knowledge Badge EAA, das vom [DACH-Verband](ht
 Die 1. Prüfungsrunde findet im Juni/Juli 2026 wie folgt statt:
 -	Freitag 26.06.2026 um 14-15 Uhr in Stuttgart (HdM), [Anmeldung zur Prüfung](mailto:bf-lehren@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
 -	Freitag 03.07.2026 um 14-15 Uhr in München (Pfennigparade), [Anmeldung zur Prüfung](mailto:bf-lehren@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
+
+Bitte melden Sie sich über unser Anmeldeformular (Link kommt noch) an.
+
+Kosten: Um die Unkosten der Prüfung zu decken, erheben wir einen Beitrag von 100€ für IAAP-Mitglieder bzw. 200€ für Nicht-Mitglieder (Bezahlung auf Rechnung).
