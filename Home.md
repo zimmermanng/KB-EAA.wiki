@@ -9,5 +9,5 @@ Hier finden Sie Informationen zum Knowledge Badge EAA, das vom [DACH-Verband](ht
 ## Prüfungen
 
 Die 1. Prüfungsrunde findet im Juni/Juli 2026 wie folgt statt:
--	Freitag 26.06.2026 um 14-15 Uhr in Stuttgart (HdM), [Anmeldung zur Prüfung](mailto:bf-lernen@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
--	Freitag 03.07.2026 um 14-15 Uhr in München (Pfennigparade), [Anmeldung zur Prüfung](mailto:bf-lernen@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
+-	Freitag 26.06.2026 um 14-15 Uhr in Stuttgart (HdM), [Anmeldung zur Prüfung](mailto:bf-lehren@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
+-	Freitag 03.07.2026 um 14-15 Uhr in München (Pfennigparade), [Anmeldung zur Prüfung](mailto:bf-lehren@hdm-stuttgart.de?subject=Anmeldung%20zur%20KB-EAA%20Prüfung)
