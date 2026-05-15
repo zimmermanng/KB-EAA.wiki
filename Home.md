@@ -8,7 +8,18 @@ Hier finden Sie Informationen zum Knowledge Badge EAA, das vom [DACH-Verband](ht
 
 ## Prüfungen
 
-- [Erste Prüfungsrunde: Juni/Juli 2026](erste-pruefungsrunde-jun-jul-2026)
+- 50 Fragen
+- Einfachauswahl: 1 Antwort aus 4 auswählen
+- 60 Minuten (zusätzliche Zeit kann als Nachteilsausgleich beantragt werden)
+- Präsenzprüfung
+- Geschlossenes Buch
+- Bestehensgrenze: 75% von 50 Punkten, d.h. ab 38 Punkten hat man bestanden
+
+Die Fragen der Prüfung werden sich auf alle 6 Module aus dem Syllabus beziehen, mit ungefährer gleich verteilter Anzahl pro Modul.  Beim Examen werden jeweils 5 Fragen pro Seite dargestellt. Auf jeder Seite wird ein sichtbarer Countdown angezeigt, damit Sie die Zeit im Auge behalten können. Auf der rechten Seite der Seite gibt es außerdem eine Quiz-Navigation, mit der man zu bestimmten nummerierten Fragen vor- und zurückgehen kann.
+
+Informationen zur laufenden Prüfungsrunde finden Sie [auf der KB-EAA Homepage](https://github.com/zimmermanng/KB-EAA).
+
+Die Prüfungsgebühr beträgt 100€ für IAAP-Mitglieder bzw. 200€ für Nicht-Mitglieder.
 
 ## Kontakt
 
