@@ -6,7 +6,7 @@ Hier finden Sie Informationen zum Knowledge Badge EAA, das vom [DACH-Verband](ht
 
 - KB-EAA Syllabus 1.1: [PDF](https://github.com/zimmermanng/KB-EAA/blob/3844b3bd7a8cb1927e4fb3a308f86bbe3d0bdb20/Syllabus/Syllabus-KB-EAA.V1.1.pdf), [Word-Format](https://github.com/zimmermanng/KB-EAA/blob/3844b3bd7a8cb1927e4fb3a308f86bbe3d0bdb20/Syllabus/Syllabus-KB-EAA.V1.1.docx)
 
-## Prüfungen
+## Infos zur Prüfung
 
 - 50 Fragen
 - Einfachauswahl: 1 Antwort aus 4 auswählen
@@ -20,6 +20,9 @@ Die Fragen der Prüfung werden sich auf alle 6 Module aus dem Syllabus beziehen,
 Informationen zur laufenden Prüfungsrunde finden Sie [auf der KB-EAA Homepage](https://github.com/zimmermanng/KB-EAA).
 
 Die Prüfungsgebühr beträgt 100€ für IAAP-Mitglieder bzw. 200€ für Nicht-Mitglieder.
+
+## Vergangene Prüfungsrunden
+[1. Prüfungsrunde: Jun/Jul 2026](erste-pruefungsrunde-jun-jul-2026)
 
 ## Kontakt
 
