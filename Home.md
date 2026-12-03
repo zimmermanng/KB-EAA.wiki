@@ -26,7 +26,7 @@ Die Prüfungsgebühr beträgt 100€ für IAAP-Mitglieder bzw. 200€ für Nicht
 
 ## Probelauf
 
-Zur Gewöhnung an die Prüfungsumgebung (Moodle-Basis) gibt es einen Kurs Probeexamen - KB-EAA:
+Zur Gewöhnung an die Prüfungsumgebung (Moodle-Basis) gibt es einen Probekurs:
 - Zuerst registrieren auf der [MOOC-Plattform des Kompetenzzentrums](https://mooc.hdm-stuttgart.de)
 - Dann dem Kurs [Probeexamen - KB-EAA](https://mooc.hdm-stuttgart.de/course/view.php?id=124) beitreten
 
